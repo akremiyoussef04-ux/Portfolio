@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(255, 247, 236);
+}
+header{
+  text-align: center;
+  font-size: 50px;
+  color: #7B1E1E;
+  font-family: 'Fredericka the Great', cursive;
+}
+p{
+    color: #3E432F;
+    font-size: 25px;
+    font-family: 'Ultra', serif;
+}
+h2{
+    font-size: 30px;
+    color: #7B1E1E;
+    font-family: 'Fredericka the Great', cursive;
+}
